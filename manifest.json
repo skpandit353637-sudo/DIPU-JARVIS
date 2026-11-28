@@ -1,0 +1,10 @@
+{
+  "name": "DIPU JARVIS AI",
+  "short_name": "JARVIS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#03050b",
+  "theme_color": "#ff6500",
+  "description": "DIPU JARVIS AI Assistant",
+  "icons": []
+}
